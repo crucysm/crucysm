@@ -64,12 +64,24 @@ h1 {
 	line-height: 10rem;
 }
 
-/* [lang="vi"] h1 {
-	font-family: "regular";
-} */
-
 h1:lang(vi) {
 	font-family: "regular";
+}
+
+h1:lang(vi)::after {
+	width: 100vw;
+	content: "T I Ê U Đ Ề";
+	font-family: "caps", "regular", sans-serif;
+	font-size: 8rem;
+	position: absolute;
+	text-align: center;
+	top: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: -1;
+	color: var(--a0);
+	/* letter-spacing: 3rem; */
+	text-justify: inter-word;
 }
 
 h1:lang(zh) {
@@ -468,7 +480,7 @@ article p:lang(zh) {
 	transform: translateY(-50%);
 	left: 0.5rem;
 	width: 1.5rem;
-	height: 8rem;
+	height: 12rem;
 	font-size: 1rem;
 	outline: none;
 	border-style: none;
@@ -492,7 +504,7 @@ article p:lang(zh) {
 }
 
 .toc:hover {
-	height: 10rem;
+	height: 15rem;
 	background-color: var(--c0);
 	cursor: pointer;
 }
