@@ -515,12 +515,12 @@ article p:lang(zh) {
 	max-width: 50rem;
 	border: solid 1px var(--a0);
 	margin: 0 auto;
-	padding: 1rem;
+	padding: 3px;
 	display: flex;
 	justify-content: center;
 	align-items: center;
 	flex-direction: column;
-	gap: 1rem;
+	gap: 5px;
 }
 
 .embedimg img {
@@ -531,6 +531,7 @@ article p:lang(zh) {
 
 .embedimg figcaption {
 	display: block;
+	color: var(--c1);
 	background-color: var(--a0);
 	width: 100%;
 	max-width: 50rem;
