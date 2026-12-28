@@ -12,37 +12,17 @@
 
 @font-face {
 	font-family: "regular";
-	src: url("../font/Raleway-VariableFont_wght.woff2");
+	src: url("../font/EBGaramond-VariableFont_wght.woff");
+	/* font-display: swap; fix jagged/bold font rendering */
+	/* font-weight: 100 800; */
+	/* text-rendering: optimizeLegibility; */
 }
 
 @font-face {
-	font-family: "light";
-	src: url("../font/Raleway-Light.woff");
-}
-
-@font-face {
-	font-family: "regular";
-	src: url("../font/Raleway-Regular.woff");
-}
-
-@font-face {
-	font-family: "bold";
-	src: url("../font/Raleway-Bold.woff");
-}
-
-@font-face {
-	font-family: "italic";
-	src: url("../font/Raleway-Italic.woff");
-}
-
-@font-face {
-	font-family: "thini";
-	src: url("../font/Raleway-ThinItalic.woff");
-}
-
-@font-face {
-	font-family: "script";
-	src: url("../font/Fz-MyEverything.woff");
+	font-family: "script-vi";
+	src: url("../font/Fz-MyEverything.woff") format("woff2");
+	font-display: swap; /* fix jagged/bold font rendering */
+	font-weight: 100 800;
 }
 
 @font-face {
@@ -60,28 +40,22 @@
 }
 
 h1 {
-	color: var(--c0);
+	/* color: var(--c0); */
+	color: black;
 	line-height: 10rem;
 }
 
 h1:lang(vi) {
-	font-family: "regular";
+	font-family: "script-vi";
+	font-size: 6.5rem;
+	z-index: 1;
+	position: relative;
 }
 
-h1:lang(vi)::after {
-	width: 100vw;
-	content: "T I Ê U Đ Ề";
-	font-family: "caps", "regular", sans-serif;
-	font-size: 8rem;
-	position: absolute;
-	text-align: center;
-	top: 0;
-	left: 50%;
-	transform: translateX(-50%);
-	z-index: -1;
-	color: var(--a0);
-	/* letter-spacing: 3rem; */
-	text-justify: inter-word;
+h1:lang(en) {
+	font-family: "regular";
+	z-index: 1;
+	position: relative;
 }
 
 h1:lang(zh) {
@@ -91,10 +65,15 @@ h1:lang(zh) {
 	position: relative;
 }
 
-h1:lang(zh)::after {
+h1:lang(ko) {
+	font-family: "regular";
+	z-index: 1;
+	position: relative;
+}
+
+h1::after {
 	width: 100vw;
-	content: "T I Ê U Đ Ề";
-	font-family: "caps", sans-serif;
+	font-family: "caps", "regular", sans-serif;
 	font-size: 8rem;
 	position: absolute;
 	text-align: center;
@@ -103,8 +82,16 @@ h1:lang(zh)::after {
 	transform: translateX(-50%);
 	z-index: -1;
 	color: var(--a0);
-	/* letter-spacing: 3rem; */
 	text-justify: inter-word;
+}
+
+h1:lang(vi)::after {
+	content: "T I Ê U Đ Ề";
+}
+h1:lang(en)::after,
+h1:lang(zh)::after,
+h1:lang(ko)::after {
+	content: "T I T L E";
 }
 
 h2 {
@@ -122,12 +109,13 @@ h3 {
 
 h4 {
 	font-size: 1.6rem;
-	color: var(--a3);
 	font-weight: 480;
 	font-family: sans-serif;
 	letter-spacing: 2px;
-	position: relative;
-	text-indent: 2rem;
+}
+
+h4:lang(vi) {
+	font-family: "caps";
 }
 
 /* h4::before {
@@ -158,6 +146,9 @@ p:lang(zh) {
 	letter-spacing: 1px;
 	margin-bottom: 1rem;
 }
+p:lang(vi) {
+	letter-spacing: 0.5px;
+}
 
 /* CSS Document */
 :root {
@@ -165,7 +156,8 @@ p:lang(zh) {
 	--a1: #c8b799;
 	--a2: #d6c189;
 	--a3: #b8912f;
-	--a4: #447770;
+	--a4: #048e77;
+	--a5: #dd6322;
 	--bg: #cfcfcf;
 	--b1: #f5f1e6;
 	--b2: #b8912f;
@@ -193,9 +185,11 @@ p:lang(zh) {
 }
 
 html {
-	font-size: 62.5%;
+	/* font-size: 62.5%; */
+	font-size: 68.5%;
 	color: var(--c1);
 	overflow-x: hidden;
+	font-family: "regular";
 }
 
 /* @media screen and (max-width: 1100px) {
@@ -276,6 +270,8 @@ section {
 
 .crucysm {
 	font-family: "caps", sans-serif;
+	font-size: 1.5rem;
+	letter-spacing: 3px;
 }
 
 .navigation {
@@ -306,13 +302,31 @@ section {
 	align-items: center;
 	transition: ease-in-out 0.15s;
 	border-radius: 4px;
+	position: relative;
+	font-family: "caps";
+	font-size: 1.5rem;
+}
+
+.navigation li::after {
+	content: "";
+	position: absolute;
+	width: 2px;
+	height: 1px;
+	top: 100%;
+	left: 50%;
+	transform: translateX(-50%);
+	background-color: var(--b1);
+	transition: 0.35s ease;
 }
 
 .navigation li:hover {
-	color: black;
-	/* border: solid 1px var(--c0); */
-	font-size: 350%;
-	font-family: "script-zh";
+	color: var(--a3);
+	letter-spacing: 2px;
+}
+
+.navigation li:hover::after {
+	background-color: var(--a3);
+	width: 35%;
 }
 
 .language-selector {
@@ -449,6 +463,8 @@ section {
 	padding: 0.5rem 1.5rem;
 	margin-top: 1rem;
 	border-radius: 0.5rem;
+	font-size: 1.2rem;
+	font-weight: 500;
 }
 
 .table ul li:hover {
@@ -460,6 +476,23 @@ section {
 
 article {
 	flex: 1;
+}
+
+article h4 {
+	position: relative;
+	text-indent: 2rem;
+	color: var(--a3);
+}
+
+article h4::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	position: absolute;
+	top: 50%;
+	transform: translate(-2rem, -50%);
+	border-radius: 3px;
+	background-color: var(--a3);
 }
 
 article p {
@@ -582,6 +615,10 @@ article p:lang(zh) {
 	corner-shape: superellipse(2.4);
 }
 
+.footer p:lang(vi) {
+	letter-spacing: 1px;
+}
+
 .footer0 {
 	font-size: 0.85rem;
 }
@@ -589,4 +626,16 @@ article p:lang(zh) {
 .producertag {
 	color: white;
 	padding: 0 6px;
+}
+
+.overlay {
+	background-image: url("../img/overlay/003.png");
+	background-size: cover;
+	background-position: center;
+	z-index: 10;
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	opacity: 0.05;
 }
