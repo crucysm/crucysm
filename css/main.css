@@ -157,7 +157,8 @@ p:lang(vi) {
 	--a2: #d6c189;
 	--a3: #b8912f;
 	--a4: #048e77;
-	--a5: #dd6322;
+	/* --a5: #dd6322; */
+	--a5: #a83228;
 	--bg: #cfcfcf;
 	--b1: #f5f1e6;
 	--b2: #b8912f;
@@ -300,7 +301,7 @@ section {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	transition: ease-in-out 0.15s;
+	transition: ease 0.15s;
 	border-radius: 4px;
 	position: relative;
 	font-family: "caps";
@@ -320,8 +321,8 @@ section {
 }
 
 .navigation li:hover {
-	color: var(--a3);
-	letter-spacing: 2px;
+	color: var(--a5);
+	border: solid 1px var(--a5);
 }
 
 .navigation li:hover::after {
@@ -492,7 +493,8 @@ article h4::before {
 	top: 50%;
 	transform: translate(-2rem, -50%);
 	border-radius: 3px;
-	background-color: var(--a3);
+	background-color: var(--b1);
+	border: solid 1px var(--a0);
 }
 
 article p {
