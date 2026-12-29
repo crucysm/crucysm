@@ -20,9 +20,9 @@
 
 @font-face {
 	font-family: "script-vi";
-	src: url("../font/Fz-MyEverything.woff") format("woff2");
+	src: url("../font/FZ-MYEVERYTHING.woff");
 	font-display: swap; /* fix jagged/bold font rendering */
-	font-weight: 100 800;
+	font-weight: 100 1000;
 }
 
 @font-face {
