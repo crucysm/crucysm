@@ -2,9 +2,9 @@
 const translations = {
   vi: {
     site: "thiết kế tạp lục",
-    nav1: "PHƯƠNG PHÁP LUẬN",
-    nav2: "TÁI ĐỊNH NGHĨA",
-    nav3: "MỞ RỘNG",
+    nav1: "PHƯƠNG\nPHÁP",
+    nav2: "ĐỊNH\nNGHĨA",
+    nav3: "MỞ\nRỘNG",
     prev: "↼ chủ đề trước",
     next: "chủ đề sau ⇁",
     tocbutton: "M\nỤ\nC\n\nL\nỤ\nC",
@@ -32,26 +32,26 @@ const translations = {
   },
   en: {
     site: "design miscellany",
-    nav1: "METHODOLOGY",
-    nav2: "REINTERPRETATION",
-    nav3: "PERIPHERY",
+    nav1: "METHOD\nOLOGY",
+    nav2: "REINTER\nPRETATION",
+    nav3: "PERI\nPHERY",
     prev: "↼ prev. article",
     next: "next article ⇁",
     tocbutton: "M\nO\nR\nE",
     toctitle: "目录",
     chapter: "P",
     category: "reinterpretation: color theory",
-    article: "« The Association between Color and Visual Weight »",
+    article: "visual fundamentals",
     de: "first draft · dec-29-2026 · winter",
     herocontent:
-      "紫微斗数最早文献之孤本 ，明万历九年金陵书坊王氏洛川刊本 。卷之一备列安星诸诀\n安身命 、安紫府 、布南北二斗 、安四化及诸杂曜）卷之二论诸星庙陷生克制化与看命捷法 、\n身命十二宫吉凶便览、流年太岁吉凶；卷之三收斗数指南、骨髓赋注解、女命骨髓赋注解与定富贫贱各局；\n卷之四分述十四正曜及各杂曜星论、入命入限吉凶；卷之五增补诸篇赋文断诀。较《紫微斗数全书》更为古远，\n倪海厦《天纪》体系可互为参证。",
-    count: "共 23 节 · 逐段可检索",
-    p1: "弁言",
-    p2: "明",
-    p3: "紫微斗数",
+      "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.",
+    count: "collapse as 5 main ideas · 500 words estimated",
+    p1: "problem",
+    p2: "opening",
+    p3: "elaboration",
     p4: "而本书实涉关",
     p5: "親枝",
-    p6: "兩菜",
+    p6: "abstract",
     p7: "久衣羽羊",
     img1: "IMG. Lemme check",
     backtotop: "↑ 回到卷首",
@@ -101,7 +101,7 @@ const translations = {
     toctitle: "目录",
     chapter: "章",
     category: "재해석: 색채 이론",
-    article: "« 文章标题 »",
+    article: "색채와 시각적 무게감의 관계",
     de: "宋代 · 明辑 · 题[宋]陈希夷撰 、[宋]白玉蟾增辑；明刊孤本 ，心一堂术数古籍整理编校小组点校",
     herocontent:
       "紫微斗数最早文献之孤本 ，明万历九年金陵书坊王氏洛川刊本 。卷之一备列安星诸诀\n安身命 、安紫府 、布南北二斗 、安四化及诸杂曜）卷之二论诸星庙陷生克制化与看命捷法 、\n身命十二宫吉凶便览、流年太岁吉凶；卷之三收斗数指南、骨髓赋注解、女命骨髓赋注解与定富贫贱各局；\n卷之四分述十四正曜及各杂曜星论、入命入限吉凶；卷之五增补诸篇赋文断诀。较《紫微斗数全书》更为古远，\n倪海厦《天纪》体系可互为参证。",
@@ -121,6 +121,12 @@ const translations = {
     producertag: "落熹",
   },
 };
+
+//function remove line-break at navigation at larger screen size
+// function removeLinebreak() {
+//   const nav = document.querySelectorAll('[data-i18n-key="nav1"]')
+  
+// }
 
 // switch and save lang choice to local
 function switchLanguage(lang) {
